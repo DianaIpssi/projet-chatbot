@@ -1,0 +1,27 @@
+REFERENTIEL DE COMPETENCES TECHNIQUES - DEVELOPPEUR IA
+
+NIVEAU DEBUTANT (requis pour l'alternance) :
+- Bases de JavaScript et Node.js
+- Comprendre ce qu'est une API REST
+- Avoir utilise fetch ou axios
+- Connaitre les concepts de base de l'IA generative
+
+NIVEAU INTERMEDIAIRE (requis pour CDI Bac+3) :
+- Maitriser les appels API avec authentification Bearer
+- Savoir utiliser dotenv pour securiser les cles
+- Comprendre les tokens et leur impact sur les couts
+- Avoir implemente un chatbot avec historique messages[]
+- Connaitre les providers : Mistral, Groq, HuggingFace
+
+NIVEAU AVANCE (requis pour CDI Bac+5) :
+- Maitriser la mise en place d'une pipeline RAG complete
+- Savoir creer et utiliser un vector store avec Pinecone
+- Implementer le Function Calling et la boucle agentique
+- Appliquer les bonnes pratiques : refactorisation, garde-fous de cout
+- Connaitre les principes d'Ethical AI : biais, transparence, RGPD
+
+OUTILS ET TECHNOLOGIES DU MARCHE :
+- LLM : Mistral AI, Groq, OpenAI, Anthropic Claude
+- Bases vectorielles : Pinecone, Weaviate, Chroma
+- Frameworks : LangChain, LlamaIndex
+- Cloud : AWS Bedrock, Azure OpenAI, Google Vertex AI

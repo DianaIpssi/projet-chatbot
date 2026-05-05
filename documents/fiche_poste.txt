@@ -1,0 +1,26 @@
+FICHE DE POSTE - DEVELOPPEUR IA
+
+Intitule du poste : Developpeur IA / Integrateur d'API LLM
+Niveau : Bac+3 a Bac+5
+Type de contrat : CDI ou alternance
+Lieu : Remote ou hybride
+
+MISSIONS PRINCIPALES :
+- Integrer des API d'intelligence artificielle generative dans des applications Node.js
+- Concevoir et implementer des pipelines RAG (Retrieval-Augmented Generation)
+- Developper des chatbots et agents conversationnels avec Tool Use
+- Optimiser les couts d'inference et mettre en place des garde-fous
+- Assurer la qualite et la fiabilite des reponses generees
+
+COMPETENCES TECHNIQUES REQUISES :
+- Maitrise de Node.js et JavaScript asynchrone (async/await)
+- Experience avec les API REST et le protocole fetch
+- Connaissance des LLM : Mistral, Groq, HuggingFace
+- Maitrise de Pinecone ou equivalent pour les bases vectorielles
+- Comprehension des concepts : tokens, embeddings, chunking, prompting
+- Bonnes pratiques : gestion des erreurs, refactorisation, securite des cles API
+
+PROFIL RECHERCHE :
+- Curieux, autonome, a l'aise avec la documentation technique
+- Sensibilite aux enjeux ethiques de l'IA
+- Capacite a vulgariser des concepts techniques

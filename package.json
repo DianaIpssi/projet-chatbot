@@ -1,0 +1,15 @@
+{
+  "name": "projet-final-chatbot-rag",
+  "version": "1.0.0",
+  "description": "Projet final Chatbot RAG - Assistant Recrutement Tech",
+  "main": "rag-pipeline.js",
+  "type": "commonjs",
+  "scripts": {
+    "create-index": "node create-index.js",
+    "embed-documents": "node embed-documents.js",
+    "ask": "node rag-pipeline.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5"
+  }
+}

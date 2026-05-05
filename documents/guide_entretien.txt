@@ -1,0 +1,26 @@
+GUIDE D'ENTRETIEN TECHNIQUE - DEVELOPPEUR IA
+
+DEROULEMENT DE L'ENTRETIEN :
+L'entretien se deroule en deux parties : une partie technique (45 minutes) et une partie comportementale (15 minutes).
+
+QUESTIONS TECHNIQUES TYPIQUES :
+Sur Node.js et les API :
+- Expliquez la difference entre GET et POST dans une requete HTTP
+- Comment gerez-vous les erreurs dans un appel fetch ?
+- Pourquoi utilise-t-on dotenv pour les cles API ?
+
+Sur les LLM et l'IA generative :
+- Qu'est-ce qu'un token ? Comment impacte-t-il les couts ?
+- Expliquez le role des messages system, user et assistant
+- Qu'est-ce qu'une hallucination et comment la limiter ?
+
+Sur le RAG :
+- Decrivez les 5 etapes d'une pipeline RAG
+- Pourquoi utilise-t-on une base vectorielle plutot qu'une base SQL ?
+- Qu'est-ce que le chunking et quels parametres faut-il regler ?
+
+CE QU'ON EVALUE :
+- La clarte des explications : sait-on expliquer un concept simplement ?
+- La pratique : a-t-on deja code ces fonctionnalites ?
+- La curiosite : connait-on les outils recents du marche ?
+- L'ethique : est-on conscient des risques lies a l'IA ?
